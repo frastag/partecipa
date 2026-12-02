@@ -5,7 +5,7 @@ name: partecipa
 
 services:
   postgres:
-    image: postgres:18.7
+    image: postgres:19.0
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
